@@ -5,8 +5,8 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorLight = '#E91E63'; // Pink/Magenta to match app icon
+const tintColorDark = '#FF69B4'; // Lighter pink for dark mode
 
 export const Colors = {
   light: {

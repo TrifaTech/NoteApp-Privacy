@@ -30,7 +30,19 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Local Android signing (passwords must not be in git)
+credentials.json
+google-services.json
+google-services.json.*
+**/release.keystore
+keystore/
+
+# local env files (legacy)
 .env*.local
 
 # typescript
@@ -41,3 +53,10 @@ app-example
 # generated native folders
 /ios
 /android
+
+# IDE
+.vscode/
+.idea/
+
+# logs
+*.log
